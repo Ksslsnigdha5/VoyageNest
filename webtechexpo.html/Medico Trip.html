@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoyageNest - Medico Trip Planner</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            line-height: 1.6;
+            margin: 20px;
+            padding: 0;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            font-family: "Magneto", cursive, sans-serif;
+            font-size: 4rem;
+            margin-bottom: 20px;
+            color: navy;
+            text-align: center;
+        }
+        h2 {
+            color: #007bff;
+            text-align: center;
+            margin-top: 30px;
+        }
+        p {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        ul {
+            margin-bottom: 10px;
+            list-style-type: square;
+        }
+        ul li {
+            margin-bottom: 5px;
+        }
+        .button-container {
+            text-align: left;
+            margin-bottom: 20px;
+            margin-left: 20px;
+        }
+        input[type='button'] {
+            background-color: navy;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+        input[type='button']:hover {
+            background-color: #001f4d;
+        }
+        .medico-section {
+            background-color: #e0f7fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .hospital-list {
+            cursor: pointer;
+        }
+        .doctor-list {
+            display: none;
+            margin-top: 10px;
+        }
+        .doctor-list li {
+            margin-bottom: 5px;
+        }
+        .plan-trip-button {
+            text-decoration: none;
+        }
+        .note {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 1.2em;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="button-container">
+        <input type="button" value="Back" onClick="history.go(-1)">
+        <a href="" class="home-button"><input type="button" value="Home"></a>
+    </div>
+    
+    <h1>VoyageNest</h1>
+    <h2>Medico Trip Planner for Andhra Pradesh and Telangana</h2>
+
+    <div class="medico-section">
+        <h3>Hospitals in Andhra Pradesh</h3>
+        <ul class="hospital-list">
+            <li><b>Apollo Hospital, Hyderabad</b></li>
+            <li><b>Care Hospital, Visakhapatnam</b></li>
+            <li><b>Yashoda Hospital, Secunderabad</b></li>
+            <li><b>Narayana Medical College & Hospital, Nellore</b></li>
+        </ul>
+        <ul class="doctor-list">
+            <li><b>Apollo Hospital, Hyderabad:</b> Dr. John Doe, Cardiologist</li>
+            <li><b>Care Hospital, Visakhapatnam:</b> Dr. Jane Smith, Neurologist</li>
+            <li><b>Yashoda Hospital, Secunderabad:</b> Dr. Mike Johnson, Oncologist</li>
+            <li><b>Narayana Medical College & Hospital, Nellore:</b> Dr. Sarah Brown, Pediatrician</li>
+        </ul>
+    </div>
+
+    <div class="medico-section">
+        <h3>Hospitals in Telangana</h3>
+        <ul class="hospital-list">
+            <li><b>Care Hospital, Hyderabad</b></li>
+            <li><b>Medicover Hospital, Madhapur</b></li>
+            <li><b>Continental Hospital, Gachibowli</b></li>
+            <li><b>Global Hospital, Lakdi-ka-pul</b></li>
+        </ul>
+        <ul class="doctor-list">
+            <li><b>Care Hospital, Hyderabad:</b> Dr. William Taylor, Orthopedic Surgeon</li>
+            <li><b>Medicover Hospital, Madhapur:</b> Dr. Emily Green, Gynecologist</li>
+            <li><b>Continental Hospital, Gachibowli:</b> Dr. Robert White, Dermatologist</li>
+            <li><b>Global Hospital, Lakdi-ka-pul:</b> Dr. Olivia Clark, Psychiatrist</li>
+        </ul>
+    </div>
+
+    <div class="button-container">
+        <a href="file:///C:/Users/SRI/Desktop/projects/rought.html/hotel%20roms.html" class="plan-trip-button"><input type="button" value="Plan Your Trip"></a>
+    </div>
+    
+    <div class="note">
+        Please ensure to check the availability and book your appointments in advance.
+    </div>
+
+    <script>
+        // JavaScript for showing/hiding doctor lists on click
+        document.addEventListener('DOMContentLoaded', function() {
+            const hospitalLists = document.querySelectorAll('.hospital-list');
+            hospitalLists.forEach(function(list) {
+                list.addEventListener('click', function() {
+                    const doctorList = this.nextElementSibling;
+                    doctorList.style.display = doctorList.style.display === 'none' ? 'block' : 'none';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
